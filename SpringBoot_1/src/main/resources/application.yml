@@ -1,0 +1,17 @@
+server:
+  port: 9090
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+  data:
+    mongodb:
+      uri: mongodb+srv://jiawei:David20050408@cluster-1.q41t1bz.mongodb.net/CharityPost?retryWrites=true&w=majority
+
+ip: localhost
+
+jwt:
+  secret: "SuperSecurityKey"
+  expiration: 3600
